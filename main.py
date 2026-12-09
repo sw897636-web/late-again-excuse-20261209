@@ -14,8 +14,8 @@ could say at the office door, with the laugh landing in the last word.
 import os
 
 LINE = (
-    "I was on time until my elevator stopped on floor 3 for 25 minutes "
-    "so a man in a wedding suit could rehearse his vows to the mirror, twice."
+    "Sorry I'm late, I locked my keys in the car and my 80-year-old "
+    "neighbor got it open in six seconds, so we had to have a talk."
 )
 
 
